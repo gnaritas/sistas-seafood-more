@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sistas-seafood-more-demo.up.railway.app/sitemap.xml

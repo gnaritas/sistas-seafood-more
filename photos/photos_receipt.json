@@ -1,0 +1,50 @@
+{
+ "slug": "sistas-seafood-more",
+ "biz": "Sista's Seafood",
+ "detail_name": "Sista\u2019s Seafood",
+ "matched_name": "Sista\u2019s Seafood",
+ "matched_addr": "23830 W Eames St, Channahon, IL 60410",
+ "fid": "0x880e89004c497599:0x12e6e0536bf73e9f",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-19T18:30:41-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjOM1wr73AUbfT7_lQIsM4AKApyguq5EI7IzljuUaSqHip4vTVOiKsS-sRFcz2Pp942HtKkOEu8rart9X9XTxtb9X_SVL-FLrG-9uHip7OggXrftpJPoxn9692FHlLEE9Gd6ZKT3dr4T3LC=w900-h675-p-k-no",
+   "bytes": 104773,
+   "w": 900,
+   "h": 675,
+   "sha256": "889787a2ab02fbaa",
+   "alt": "Front of Sista's Seafood & More at 23830 W Eames St, Channahon IL, with the red Sista's Seafood logo on the window"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg3jagdVPzOPAhTUvJFQGU_GaxKRIy8c2zOQKdMxIrNoHQ_A7l7J1mfjdBxPYx2rLBe5obxdougb7ZEg_0KQtXFsOysicpU2RTnL7P8MOBJmmlC_3MzaqB2Jm1dh2fNa-g_zq9h2fwuSHI2=w900-h675-p-k-no",
+   "bytes": 107721,
+   "w": 900,
+   "h": 675,
+   "sha256": "7f3b3c9199480a66",
+   "alt": "Sista's Special \u2014 a tray of fried shrimp and fish with fried potatoes"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiGF3aB88JCSx9rbk2edwFSCTWviXkNRv8L6dUZKtKwF-ct-AuOBpHVEELp0cUwS6i0hAVqjPUawnzBkMoUf_hw3wZMndJDgYywO_5H4pnLa8C4EBiAzvXFzhng5Dq-KdetUDA4lOyNVRw=w900-h675-p-k-no",
+   "bytes": 114387,
+   "w": 900,
+   "h": 675,
+   "sha256": "8fa6f95effed903b",
+   "alt": "Fried chicken pieces on a bun with sauce, in a takeout container"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjj0Z6s-VYekhXw-pHfsJjc2WXoTJ-CtlH4aSOys_K6OU80sn37cbnIXFbMROxl8j27YO4KfoehgxPh_QlkUaASBV0xp3OVt9XbUchkxOJrVm5rJtJAmPcgCev34_CxDZNrFFe3QKWOsiQ=w900-h675-p-k-no",
+   "bytes": 116301,
+   "w": 900,
+   "h": 675,
+   "sha256": "f55eeebc55d4128f",
+   "alt": "Two takeout containers of fried chicken, crinkle fries, fried balls and a cup of sauce"
+  }
+ ],
+ "photos_available_on_listing": 10
+}
